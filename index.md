@@ -10,7 +10,7 @@ welcome! this is barnacl437's new home(page) on the web. for now by default it w
 for a tldr thingy called about me, check it out [here](/aboutme).
 
 ### <center> contact me</center>
-[bluesky @ barnacl437.is-a.dev](https://bsky.app/profile/did:plc:dphhes537ocs3djh3o3vovac/post/3msddl3eoyc2g) | [github @ barnacl437](https://github.com/barnacl437) | [my steam account](https://steamcommunity.com/id/barnacl437/) | discord at `barnacl437` | prefer electrically mailing method? shoot me a mail at barnacl437 at disroot dot org. promotional emails or service suggestions are rejected. i dont accept any offer right now. 
+[bluesky @ barnacl437.is-a.dev](https://bsky.app/profile/did:plc:dphhes537ocs3djh3o3vovac/post/3msddl3eoyc2g) | [github @ barnacl437](https://github.com/barnacl437) | [my steam account](https://steamcommunity.com/id/barnacl437/) | discord at [`barnacl437`](https://discord.com/users/853668840331542578) | prefer electrically mailing method? shoot me a mail at barnacl437 at disroot dot org. promotional emails or service suggestions are rejected. i dont accept any offer right now. 
 
 
 <details><summary>regarding the way of communication... <small><small>(a bit long, so i put it in a collapsible)</small></small></summary>
