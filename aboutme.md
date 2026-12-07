@@ -11,12 +11,11 @@ knows *vietnamese* (n), *english* (b2), *toki pona* (a1, super rusty). currently
 
 i also know some python, years-long basic html/css, rusty windows batch, and navigable posix shell commands. looking to learn java, c/c++, and js some time. im also interested in some other esoteric languages too.
 
-about the name... barnett is a pseudonym. thats it.
 
 for the last few years i tried developing a proficiency in the commonwealth variants of english. specifically, i prefer the standard established in the *Oxford English Dictionary*, with various tweaks and adjustments. you will certainly notice my writing style when you read my blog posts, especially the recent ones, and other texts i've written elsewhere in the recent time. though nothing is exactly that consistent. so don't really expect consistency though.
 
 
-regarding my name(s). the name "barnett" is an anglicized pseudonym. the reason i dont choose to give out my real name is obviously, for personal privacy. i only started using "barnett" since c. 2025, when i thought the name "barney" sounded a bit generic. in fact, i used to use *barney barnes* as a western pseudonym so that i look like some random internet person. i go online by *barnacl437*, which traces its origin from the *Half-Life* video game series, particularly [those creatures](https://combineoverwiki.net/wiki/Barnacle) mounted on the ceiling and catch their preys using a long tongue sticking out from their open mouth. and yes, barney is barney calhoun who worked at black mesa before the resonance cascade. barnett is simply a variant of the name barney.
+regarding my name(s). barnett is a pseudonym. the reason i dont choose to give out my real name is obviously, for personal privacy. i only started using "barnett" since c. 2025, when i thought the name "barney" sounded a bit generic. in fact, i used to use *barney barnes* as a western pseudonym so that i look like some random internet person. i go online by *barnacl437*, which traces its origin from the *Half-Life* video game series, particularly [those creatures](https://combineoverwiki.net/wiki/Barnacle) mounted on the ceiling and catch their preys using a long tongue sticking out from their open mouth. and yes, barney is barney calhoun who worked at black mesa before the resonance cascade. barnett is simply a variant of the name barney.
 
 
 # <center>pacific void centre?</center>
