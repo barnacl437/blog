@@ -6,7 +6,7 @@ layout: "layout.html"
 </small>
 <hr>
 
-welcome! this is barnacl437's new home(page) on the web. for now by default it works as a blog site, more stuff incoming. powered by <a href="https://11ty.dev">eleventy</a>.
+welcome! this has been barnacl437's site on the web. lots of weird stuffs please dont mind.
 for a tldr thingy called about me, check it out [here](/aboutme).
 
 ### <center> contact me</center>
@@ -18,15 +18,11 @@ for a tldr thingy called about me, check it out [here](/aboutme).
 </details>
 
 ### <center>privacy & licence notice</center>
-this website is fully static with virtually no client-side features utilizing javascript. this website should never ask you for cookie (hopefully). why would i need to place a small data into your device when all you do is just read? [oh allah](## "wait im not a muslim believer lol just a cool way of saying omg"), but please dont mind if your browser has a caching function which caches this website into a cache section on your caching disk. thats purely the caching cached website not any nasty caching tracking stuff. lots of "cache"s, heh? 
+this website is fully static with virtually no client-side features utilizing javascript. this website should never ask you for cookie (hopefully). why would i need to place a small data into your device when all you do is just read? alas, but please dont mind if your browser has a caching function which caches this website into a cache section on your caching disk. thats purely the caching cached website not any nasty caching tracking stuff. lots of "cache"s, heh? 
 
-licensed under 437CAL. for more information you can read the licence [here](/LICENCE.txt).
-<!--
-{% for post in collections.article reversed %}
-  <article>
-    <h2><a href="{{ post.url }}">{{ post.data.title }}</a></h2>
-    <time class="small default">{{ post.data.date | date: "%d %B %Y" }}</time>
-  </article>
-{% endfor %}
--->
+all contents on this website are licensed under 437CAL. for more information you can read the licence [here](https://github.com/barnacl437/blog/blob/main/LICENCE.txt).
+
+---
+
+by the way. this site has been featured on [1mb.club](https://1mb.club/#557) for a while, though the size is a bit incorrect (its been heftily beefier). i aim to make this website simple, almost free from redundant, excessive and unresponsive web technologies. this is and will always a website, simply.
 

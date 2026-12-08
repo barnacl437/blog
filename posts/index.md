@@ -13,3 +13,14 @@ here comes my writings. intermittently blogged since 2023<sup>tm</sup>. here are
     <time class="small default" style="color: #2ff1c4">{{ post.data.date | date: "%d %B %Y" }}</time>
   </article>
 {% endfor %}
+
+
+<!-- archived code below, for historical purpose. do not delete -->
+<!--
+{% for post in collections.article reversed %}
+  <article>
+    <h2><a href="{{ post.url }}">{{ post.data.title }}</a></h2>
+    <time class="small default">{{ post.data.date | date: "%d %B %Y" }}</time>
+  </article>
+{% endfor %}
+-->
