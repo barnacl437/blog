@@ -1,5 +1,6 @@
 ---
 layout: layout.html
+title: about the site
 ---
 # <center> some introduction... ig</center> 
 
@@ -26,6 +27,7 @@ the name is based on what i call a *pole of inaccessibility*, specifically [*Poi
 if that sounds boring to you, yep. that's just all what it is. heh.
 
 
+
 # <center> site's editorial style and notice </center>
 
 this is a personal website, so expect opinions. however i will certainly try to be politically unaligned to avoid unnecessary discrimination and hateful ideas. 
@@ -34,8 +36,9 @@ i usually do not offer sponsorship or advertisement anywhere (this means, any so
 
 i was born with a non-english-native background, and still in that state by today. and to be really frank, my english, therefore, isn't perfect. i am constantly reflecting myself and learning everyday, so i am open to feedback. feel free to chuck me an email to the address in the home page. mind your language and make clear of your purpose, btw :-)
 
-...yes, i do use github copilot to fix my site. this site has large language model-assisted contributions. i just dont let it commit in place of me, and do check out what the LLM/agent has done for me (i, a human, test the results). all the contents written in human languages on this website are *strictly guaranteed to be written by human*, and i will still do manual changes where necessary. 
+for my opinion on ai/llm: it could be a good tool given it be used responsibly. and as a disclosure some llm generated contents are involved in this site, mostly for designing and optimization upon stuff ive been doing manually for a while. i would never let a chatbot write any content for me, or feature llm generated images/audios/videos as integral parts of this website. even so, if this disclosure affected your decision to continue viewing this site, yes. i respect your choice. nevertheless, i always try to keep this website less like a slop, and more like a place where anyone is welcome. 
 
-i do not endorse, nor oppose, the use of AI/large language models in software development, and impose that idea to anyone reading this site. but i believe in a "slopless", responsible use of them, and the right to make ones own decision whether AI/LLM should be involved in their projects. either you think it is bad to use AI regardless of anything or not, i acknowledge and respect your opinion, and your choice to whether continue visiting this site. 
+### <center>privacy & licence notice</center>
+this website is fully static with virtually no client-side features utilizing javascript. this website should never ask you for cookie (hopefully). why would i need to place a small data into your device when all you do is just read? alas, but please dont mind if your browser has a caching function which caches this website into a cache section on your caching disk. thats purely the caching cached website not any nasty caching tracking stuff. lots of "cache"s, heh? 
 
-after all, we never owed each other anything over our opinions, and we, humans, wont spite each other because of so. in return, i will certainly try to make this website less like a deliberately generic slop, and more like a place where anyone is welcome. 
+all contents on this website are licensed under 437CAL. for more information you can read the licence [here](https://github.com/barnacl437/blog/blob/main/LICENCE.txt).
