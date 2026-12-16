@@ -19,11 +19,13 @@
 			<p class="article-site-label">da webz o barnz</p>
 			<p><!-- a href="https://barnacl437.is-a.dev">main website</a--> 
 				 <a href="/index.html">home index</a> | <a href="/posts/"> back to posts index</a> | you are currently at <code>{{ page.url }}</code></p>
-			<h1>{{ title | default: "_construction_page" }}</h1>
+			
+		<div class="post-heading">
+			 <h1>{{ title | default: "_construction_page" }}</h1>
 			{% if standfirst %}
   				<h4 class="standfirst">{{ standfirst | escape }}</h4> <!-- use "standfirst:" along with other post headers -->
-			
-			{% endif %}
+		</div>	
+			{% endif %} 
 			<p style="font-size:14px; color: chartreuse;"> {{ page.date | readableDate }} {{ time }} </p> <!-- time is redundant anyway lol -->
 			<hr style="border: dotted; border-color: aquamarine; margin-top: 48px;">
 		</header>
@@ -36,3 +38,8 @@
 			<p>(copydown) MMXXVI barnacl437.</p>
 	</body>
 </html>
+
+
+<!-- remember the typical header/metadata layout for each post: three hyphens above, title:, standfirst:, date:, tag:, three hyphens below. 
+ dude i actually keep forgetting this so yeah dont blame me -->
+		

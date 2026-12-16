@@ -78,6 +78,13 @@ meta {
   }
 }
 
+.post-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 1rem;
+}
+
 .site-header__identity,
 .site-navigation {
   min-width: 0;
