@@ -24,9 +24,11 @@
 			 <h1>{{ title | default: "_construction_page" }}</h1>
 			{% if standfirst %}
   				<h4 class="standfirst">{{ standfirst | escape }}</h4> <!-- use "standfirst:" along with other post headers -->
-		</div>	
+		
 			{% endif %} 
 			<p style="font-size:14px; color: chartreuse;"> {{ page.date | readableDate }} {{ time }} </p> <!-- time is redundant anyway lol -->
+			</div>
+			
 			<hr style="border: dotted; border-color: aquamarine; margin-top: 48px;">
 		</header>
 		<main>
