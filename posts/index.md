@@ -4,7 +4,8 @@ layout: "layout.html"
 ---
 
 
-here comes my writings. i guess.
+here comes my writings. i write about many things, usually you'd expect heaps of technology prattlings 
+but sometimes other topics. i'm always discovering any new funny stuff to write about.
 
 
 {% for post in collections.article reversed %}
